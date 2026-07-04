@@ -2240,7 +2240,7 @@ function kirimWAHutang(nama,sisa){
   const hp=normalizeHP(hpRaw);
   if(!hp){toast('Nomor HP anggota belum diisi di Data Anggota','D');return;}
   const pesan=`Assalamualaikum warahmatullahi wabarakatuh.\n\n`+
-    `${salamWaktu()}. Mohon maaf mengganggu. Izin Bapak/Ibu ${nama}, mengingatkan terkait pembayaran ambilan barang harian di koperasi CIG BPTD Kelas II Gorontalo sebesar ${rp(sisa)}. Mohon berkenan untuk dilunasi. Terima kasih\n\n`+
+    `${salamWaktu()}. Mohon maaf mengganggu. Izin Bapak/Ibu ${nama}, mengingatkan terkait pembayaran ambilan barang harian di koperasi CIG BPTD Kelas II Gorontalo sebesar ${rp(sisa)}. Mohon berkenan untuk dilunasi. Terima kasih.\n\n`+
     `Wassalamu'alaikum warahmatullahi wabarakatuh.`;
   const url=`https://wa.me/${hp}?text=${encodeURIComponent(pesan)}`;
   window.open(url,'_blank');
