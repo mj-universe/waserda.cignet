@@ -24,12 +24,7 @@ Waserda CIG adalah sistem digital manajemen koperasi konsumsi yang dirancang unt
 ---
 
 ## Teknologi
-
-- Frontend: HTML, CSS, JavaScript
-- Backend: Google Apps Script
-- Database: Google Sheets
 - Hosting: GitHub Pages
-- Biaya operasional: **Rp 0**
 
 ---
 
